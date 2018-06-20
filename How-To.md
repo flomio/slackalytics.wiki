@@ -6,7 +6,7 @@
 
 - Click Add Outgoing Webhook integration  
 
-- Change the channel to the one you want to monitor
+- Change the c![](https://imgur.com/fq8AVVx)hannel to the one you want to monitor
 
 -   Leave Trigger Words blank  
 
@@ -24,4 +24,5 @@ Then you can see the dates and a count of the Flomio Staff words (if you want to
 Click the date you want to see and you will see a chart of the hours and how much was said during that period.
 
 ![](https://i.imgur.com/kvuUoPe.png)
+
 ![](https://imgur.com/fq8AVVx)
