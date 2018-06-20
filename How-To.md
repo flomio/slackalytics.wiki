@@ -22,3 +22,6 @@
 
 Then you can see the dates and a count of the Flomio Staff words (if you want to see the Customer count, go to Channel Name > Flomio Staff). 
 Click the date you want to see and you will see a chart of the hours and how much was said during that period.
+
+![](https://i.imgur.com/kvuUoPe.png)
+![](https://imgur.com/fq8AVVx)
