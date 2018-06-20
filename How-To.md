@@ -25,4 +25,4 @@ Click the date you want to see and you will see a chart of the hours and how muc
 
 ![](https://i.imgur.com/kvuUoPe.png)
 
-![](https://imgur.com/fq8AVVx)
+![](https://i.imgur.com/fq8AVVx.png)
